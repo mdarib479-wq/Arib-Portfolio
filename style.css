@@ -1,6 +1,6 @@
 
 /* =====================================
-   AMIT KUMER DAS - PERSONAL PORTFOLIO
+   Arib - PERSONAL PORTFOLIO
    ===================================== */
 
 /* GOOGLE FONT */
@@ -389,8 +389,181 @@ footer {
     .section-title h2 {
         font-size: 28px;
     }
+   
+/* ==================================
+   EMERALD GREEN PORTFOLIO THEME
+   ================================== */
 
-    .about-content {
-        padding: 25px;
+:root {
+    --primary: #059669;
+    --background: #ecfdf5;
+    --card: #ffffff;
+    --text: #52665d;
+}
+
+/* Main Background */
+
+body {
+    background: #ecfdf5;
+    color: #16352b;
+}
+
+/* Navigation */
+
+header {
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #d1fae5;
+}
+
+.logo {
+    color: #064e3b;
+}
+
+.nav-links a {
+    color: #365c4c;
+}
+
+.nav-links a:hover {
+    color: #059669;
+}
+
+.menu-btn {
+    color: #064e3b;
+}
+
+/* Hero Section */
+
+.welcome {
+    color: #059669;
+}
+
+.hero h1 {
+    color: #064e3b;
+}
+
+.hero h1 span {
+    color: #059669;
+}
+
+.hero h2 {
+    color: #365c4c;
+}
+
+.hero-content > p {
+    color: #52665d;
+}
+
+/* Buttons */
+
+.btn {
+    background: #059669;
+    border-color: #059669;
+    color: #ffffff;
+}
+
+.btn:hover {
+    background: #047857;
+    color: #ffffff;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #059669;
+}
+
+.btn-outline:hover {
+    background: #059669;
+    color: #ffffff;
+}
+
+/* Social Links */
+
+.social-links a {
+    color: #059669;
+    border-color: #059669;
+}
+
+.social-links a:hover {
+    background: #059669;
+    color: #ffffff;
+}
+
+/* Profile Area */
+
+.image-placeholder {
+    background: #d1fae5;
+    border-color: #059669;
+    color: #059669;
+    box-shadow: 0 0 30px rgba(5, 150, 105, 0.12);
+}
+
+.image-placeholder p {
+    color: #365c4c;
+}
+
+/* Section Titles */
+
+.section-title p {
+    color: #059669;
+}
+
+.section-title h2 {
+    color: #064e3b;
+}
+
+/* About Section */
+
+.about-content {
+    background: #ffffff;
+    color: #52665d;
+    border-left-color: #059669;
+    box-shadow: 0 5px 25px rgba(5, 150, 105, 0.06);
+}
+
+/* Information Cards */
+
+.info-card {
+    background: #ffffff;
+    border-color: #d1fae5;
+    box-shadow: 0 5px 20px rgba(5, 150, 105, 0.05);
+}
+
+.info-card:hover {
+    border-color: #059669;
+    box-shadow: 0 10px 25px rgba(5, 150, 105, 0.12);
+}
+
+.info-card h3 {
+    color: #047857;
+}
+
+.info-card p {
+    color: #52665d;
+}
+
+.info-card i {
+    color: #059669;
+}
+
+/* Footer */
+
+footer {
+    background: #064e3b;
+    color: #ecfdf5;
+    border-top: 1px solid #047857;
+}
+
+/* Mobile Navigation */
+
+@media screen and (max-width: 700px) {
+    .nav-links {
+        background: #ffffff;
+        border-top: 1px solid #d1fae5;
+    }
+
+    .nav-links a {
+        color: #064e3b;
     }
 }
+
+
